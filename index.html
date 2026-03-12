@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estate Elite | Luxury Real Estate Agency</title>
+    <meta name="description" content="Discover exclusive luxury properties with Estate Elite. Your premium real estate partner for sophisticated living.">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <header id="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">ESTATE ELITE</a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#properties" class="nav-link">Properties</a></li>
+                    <li><a href="#agents" class="nav-link">Agents</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#contact" class="nav-link">Inquiry</a></li>
+                </ul>
+            </nav>
+            <a href="#contact" class="btn btn-primary" style="padding: 0.8rem 1.5rem; font-size: 0.75rem;">Contact Us</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-bg">
+                <img src="assets/hero.png" alt="Luxury Villa Exterior">
+            </div>
+            <div class="container hero-content">
+                <p class="hero-tagline fade-up">Exclusivity Redefined</p>
+                <h1 class="fade-up">Luxury Living<br>Starts Here.</h1>
+                <div class="fade-up">
+                    <a href="#properties" class="btn btn-primary">View Portfolio</a>
+                    <a href="#contact" class="btn btn-outline" style="color: white; border-color: white; margin-left: 1rem;">Get in Touch</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Search & Filter -->
+        <section id="search" class="section-padding" style="background: var(--clr-surface);">
+            <div class="container">
+                <div class="search-bar" style="background: white; padding: 2rem; box-shadow: var(--shadow-premium); display: flex; gap: 1rem; flex-wrap: wrap; margin-top: -100px; position: relative; z-index: 10;">
+                    <div style="flex: 1; min-width: 200px;">
+                        <label style="display: block; font-size: 0.75rem; text-transform: uppercase; margin-bottom: 0.5rem; color: var(--clr-text-muted);">Location</label>
+                        <input type="text" placeholder="e.g. Beverly Hills" style="width: 100%; padding: 0.75rem; border: 1px solid #ddd; outline: none;">
+                    </div>
+                    <div style="flex: 1; min-width: 150px;">
+                        <label style="display: block; font-size: 0.75rem; text-transform: uppercase; margin-bottom: 0.5rem; color: var(--clr-text-muted);">Property Type</label>
+                        <select style="width: 100%; padding: 0.75rem; border: 1px solid #ddd; outline: none;">
+                            <option>All Types</option>
+                            <option>Villa</option>
+                            <option>Penthouse</option>
+                            <option>Estate</option>
+                        </select>
+                    </div>
+                    <div style="flex: 1; min-width: 150px;">
+                        <label style="display: block; font-size: 0.75rem; text-transform: uppercase; margin-bottom: 0.5rem; color: var(--clr-text-muted);">Price Range</label>
+                        <select style="width: 100%; padding: 0.75rem; border: 1px solid #ddd; outline: none;">
+                            <option>Any Price</option>
+                            <option>$5M - $10M</option>
+                            <option>$10M - $25M</option>
+                            <option>$25M+</option>
+                        </select>
+                    </div>
+                    <div style="display: flex; align-items: flex-end;">
+                        <button class="btn btn-primary" style="padding: 0.75rem 2rem;">Search</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Properties -->
+        <section id="properties" class="section-padding">
+            <div class="container">
+                <div class="fade-up" style="text-align: center; margin-bottom: var(--space-lg);">
+                    <p style="text-transform: uppercase; letter-spacing: 0.2rem; font-size: 0.8rem; color: var(--clr-accent); margin-bottom: 1rem;">Curated selection</p>
+                    <h2>Featured Luxury Estates</h2>
+                </div>
+                <div class="grid" id="property-grid">
+                    <!-- Property Cards will be injected by main.js -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Agent Profiles -->
+        <section id="agents" class="section-padding" style="background: var(--clr-primary); color: white;">
+            <div class="container text-center">
+                <div class="fade-up" style="text-align: center; margin-bottom: var(--space-lg);">
+                    <p style="text-transform: uppercase; letter-spacing: 0.2rem; font-size: 0.8rem; color: var(--clr-accent); margin-bottom: 1rem;">Expertise</p>
+                    <h2 style="color: white;">Meet Our Specialists</h2>
+                </div>
+                <div class="grid">
+                    <div class="card fade-up" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.05);">
+                        <div class="card-img" style="aspect-ratio: 4/5;">
+                            <!-- Placeholder for Agent 1 -->
+                            <div style="width: 100%; height: 100%; background: #222; display: flex; align-items: center; justify-content: center; font-family: var(--font-heading); font-size: 1.2rem; color: #444;">[AGENT PORTRAIT]</div>
+                        </div>
+                        <div class="card-content">
+                            <h3 style="color: white; margin-bottom: 0.5rem;">Julian Sterling</h3>
+                            <p style="color: var(--clr-accent); font-size: 0.8rem; text-transform: uppercase; margin-bottom: 1rem;">Founder & CEO</p>
+                            <p style="font-size: 0.9rem; color: #999;">Dedicated to finding the most exclusive residences for the most discerning clients.</p>
+                        </div>
+                    </div>
+                    <div class="card fade-up" style="background: rgba(255,255,255,0.03); border: 1px solid rgba(255,255,255,0.05);">
+                        <div class="card-img" style="aspect-ratio: 4/5;">
+                            <!-- Placeholder for Agent 2 -->
+                            <div style="width: 100%; height: 100%; background: #222; display: flex; align-items: center; justify-content: center; font-family: var(--font-heading); font-size: 1.2rem; color: #444;">[AGENT PORTRAIT]</div>
+                        </div>
+                        <div class="card-content">
+                            <h3 style="color: white; margin-bottom: 0.5rem;">Elena Vance</h3>
+                            <p style="color: var(--clr-accent); font-size: 0.8rem; text-transform: uppercase; margin-bottom: 1rem;">Luxury Property Advisor</p>
+                            <p style="font-size: 0.9rem; color: #999;">Expertise in high-market valuations and international property acquisitions.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="section-padding">
+            <div class="container">
+                <div class="fade-up" style="text-align: center; margin-bottom: var(--space-lg);">
+                    <h2>Client Experiences</h2>
+                </div>
+                <div style="max-width: 800px; margin: 0 auto; text-align: center;">
+                    <div class="fade-up">
+                        <p style="font-family: var(--font-heading); font-size: 1.5rem; font-style: italic; margin-bottom: 2rem;">"Estate Elite provided an unparalleled level of service. Their attention to detail and understanding of luxury was evident throughout our entire acquisition process."</p>
+                        <h4 style="font-family: var(--font-body); font-weight: 600;">Marcus & Sophia Chen</h4>
+                        <p style="color: var(--clr-text-muted); font-size: 0.8rem; text-transform: uppercase;">Bel Air Homeowners</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact/Inquiry -->
+        <section id="contact" class="section-padding" style="background: var(--clr-surface);">
+            <div class="container">
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-lg); align-items: center;">
+                    <div class="fade-up">
+                        <p style="text-transform: uppercase; letter-spacing: 0.2rem; font-size: 0.8rem; color: var(--clr-accent); margin-bottom: 1rem;">Inquiries</p>
+                        <h2 style="margin-bottom: 2rem;">Secure Your Legacy</h2>
+                        <p style="margin-bottom: 2rem; color: var(--clr-text-muted);">Whether you are looking to acquire or sell an exclusive property, our team is here to provide bespoke assistance tailored to your requirements.</p>
+                        <p><strong>Address:</strong> 1200 Wilshire Blvd, Los Angeles, CA</p>
+                        <p><strong>Email:</strong> private@estateelite.com</p>
+                        <p><strong>Phone:</strong> +1 (310) 555-0123</p>
+                    </div>
+                    <form class="fade-up" style="background: white; padding: var(--space-md); box-shadow: var(--shadow-premium);">
+                        <div style="margin-bottom: 1.5rem;">
+                            <input type="text" placeholder="Full Name" style="width: 100%; padding: 1rem; border: 1px solid #eee; outline: none; font-family: inherit;">
+                        </div>
+                        <div style="margin-bottom: 1.5rem;">
+                            <input type="email" placeholder="Email Address" style="width: 100%; padding: 1rem; border: 1px solid #eee; outline: none; font-family: inherit;">
+                        </div>
+                        <div style="margin-bottom: 1.5rem;">
+                            <textarea placeholder="Message" rows="5" style="width: 100%; padding: 1rem; border: 1px solid #eee; outline: none; font-family: inherit;"></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">Send Inquiry</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer style="padding: var(--space-md) 0; border-top: 1px solid #eee; text-align: center; font-size: 0.8rem; color: var(--clr-text-muted);">
+        <div class="container">
+            <p>&copy; 2026 Estate Elite. All rights reserved. | <a href="#">Privacy Policy</a></p>
+        </div>
+    </footer>
+
+    <!-- Property Detail Modal -->
+    <div id="property-modal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <div id="modal-body">
+                <!-- Data injected by main.js -->
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
